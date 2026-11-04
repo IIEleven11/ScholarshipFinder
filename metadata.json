@@ -1,0 +1,6 @@
+{
+  "name": "ScholarMatch AI - Intelligent Scholarship Finder",
+  "description": "Discover real, tailored scholarships matching your academic profile, major, GPA, demographics, and achievements using AI with live web search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
